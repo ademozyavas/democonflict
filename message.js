@@ -1,5 +1,5 @@
 function getMessage() {
-    return "Hello from user A";
+    return "Hello from user A and B";
 }
 
 module.exports = getMessage;
